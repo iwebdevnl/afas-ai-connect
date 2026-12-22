@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "afas": {
+    "iwebdevelopment-afas": {
       "type": "http",
       "url": "https://mcp-afas.iwebdevelopment.com"
     }

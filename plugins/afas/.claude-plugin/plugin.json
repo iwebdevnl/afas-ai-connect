@@ -1,8 +1,8 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "afas-ai-connect",
-  "displayName": "AFAS AI Connect",
-  "version": "1.0.2",
+  "displayName": "AFAS AI Connect by iWebDevelopment",
+  "version": "1.0.3",
   "defaultEnabled": false,
   "description": "Connect your AI assistant to your AFAS Profit administration.",
   "author": { "name": "iWebDevelopment", "url": "https://www.iwebdevelopment.com" },
