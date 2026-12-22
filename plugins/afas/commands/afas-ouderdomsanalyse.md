@@ -1,7 +1,6 @@
 ---
 description: Ouderdomsanalyse openstaande posten uit AFAS Profit
 argument-hint: "[peildatum]"
-allowed-tools: ["mcp__plugin_afas-ai-connect_afas__get_started", "mcp__plugin_afas-ai-connect_afas__read_operation", "mcp__plugin_afas-ai-connect_afas__search_endpoints"]
 ---
 Roep eerst `get_started` aan. Maak een ouderdomsanalyse van de openstaande
 debiteuren: haal de openstaande posten op via `read_operation` (zoek de juiste

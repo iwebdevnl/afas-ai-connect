@@ -1,7 +1,6 @@
 ---
 description: Balans / grootboeksaldi uit AFAS Profit
 argument-hint: "[periode]"
-allowed-tools: ["mcp__plugin_afas-ai-connect_afas__get_started", "mcp__plugin_afas-ai-connect_afas__read_operation", "mcp__plugin_afas-ai-connect_afas__search_endpoints", "mcp__plugin_afas-ai-connect_afas__get_entity_schema"]
 ---
 Roep eerst `get_started` aan. Vraag de balans (grootboeksaldi) op via
 `read_operation` en toon per grootboekrekening het saldo, gegroepeerd naar
